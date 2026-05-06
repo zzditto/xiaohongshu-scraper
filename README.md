@@ -1,6 +1,6 @@
 # 小红书博文爬取器 (Xiaohongshu Post Scraper)
 
-一个用于爬取小红书博文图片和内容的 Claude Code Skill。
+一个用于爬取小红书博文图片和内容的 Skill。
 
 ## 功能
 
